@@ -25,3 +25,8 @@ proc-macro2 = "1.0.60"
 
 [dev-dependencies]
 bytemuck = { path = "../", features = ["derive"] }
+criterion = "0.5.1"
+
+[[bench]]
+name = "hash"
+harness = false
