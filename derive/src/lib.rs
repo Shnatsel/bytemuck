@@ -514,7 +514,7 @@ pub fn derive_byte_hash(
     impl #impl_generics ::core::hash::Hash for #ident #ty_generics #where_clause {
       #[inline]
       fn hash<H: ::core::hash::Hasher>(&self, state: &mut H) {
-        ::core::hash::Hash::hash_slice(#crate_name::bytes_of(self), state)
+        state.write(#crate_name::bytes_of(self))
       }
 
       #[inline]
